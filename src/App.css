@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+}
+
+.id-card {
+  background-color: #f3f3f3;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px;
+  text-align: left;
+  max-width: 400px;
+}
